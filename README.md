@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently an university student at Çankaya University<br>🌱 I’m currently learning pyhton,html,css,javascript,c,c++
+🔭 I'm Mehmet Koçak, a passionate computer programming student and an aspiring software developer. I love building projects that solve real-world problems and exploring new technologies.
 
 
 ## 🌐 Socials:

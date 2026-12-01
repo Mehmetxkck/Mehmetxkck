@@ -41,7 +41,7 @@ Software Engineering Student | Backend Developer | Cloud Security Enthusiast
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,js" />
 </p>
 
 ### Backend Development & Databases
@@ -53,7 +53,7 @@ Software Engineering Student | Backend Developer | Cloud Security Enthusiast
 ### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,vite" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,vite" />
 </p>
 
 ### Development Tools

@@ -10,6 +10,15 @@ Software Engineering Student | Backend Developer | Cloud Security Enthusiast
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/mehmet-kocak-turkey/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Mehmetxkck">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=Mehmetxkck&label=Profile%20Views&color=0e75b6&style=flat" />
 </p>
 
@@ -19,11 +28,11 @@ Software Engineering Student | Backend Developer | Cloud Security Enthusiast
 
 - 🎓 Software Engineering student at Adana Alparslan Türkeş Science and Technology University.
 - 💻 Passionate about backend development, cybersecurity, and cloud technologies.
-- 🔭 Currently building scalable and secure software applications.
-- 🌱 Learning Cloud Computing, DevOps, and Cloud Security.
-- 🎯 My goal is to build reliable, secure, and production-ready systems.
+- 🔭 Building secure and scalable software applications.
+- 🌱 Exploring Cloud Computing, DevOps, and Cloud Security.
+- 🎯 Focused on developing reliable and maintainable software systems.
 - 🌍 Interested in international software engineering opportunities.
-- ⚡ Always improving my technical and problem-solving skills.
+- ⚡ Committed to continuous learning and professional growth.
 
 ---
 
@@ -35,7 +44,7 @@ Software Engineering Student | Backend Developer | Cloud Security Enthusiast
   <img src="https://skillicons.dev/icons?i=python,js,html,css" />
 </p>
 
-### Backend Development
+### Backend Development & Databases
 
 <p>
   <img src="https://skillicons.dev/icons?i=fastapi,postgres" />
@@ -53,7 +62,7 @@ Software Engineering Student | Backend Developer | Cloud Security Enthusiast
   <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" />
 </p>
 
-### Currently Learning
+### Currently Exploring
 
 <p>
   <img src="https://skillicons.dev/icons?i=docker,aws,kubernetes,terraform" />
@@ -65,9 +74,9 @@ Software Engineering Student | Backend Developer | Cloud Security Enthusiast
 
 ### 🛡️ Cloud Security Monitoring Platform
 
-A backend security monitoring platform designed to analyze authentication logs, detect brute-force attacks, and manage security events.
+A Python-based security monitoring platform designed to analyze authentication logs, detect brute-force attacks, and manage security events.
 
-**Key Features:**
+**Key Features**
 
 - RESTful API development with FastAPI
 - PostgreSQL database integration
@@ -75,28 +84,29 @@ A backend security monitoring platform designed to analyze authentication logs, 
 - Security alert management
 - Data validation and automated testing
 - Log filtering and pagination
+- Error handling and logging
 
-**Tech Stack:** Python, FastAPI, PostgreSQL, Pytest
+**Tech Stack**
 
-[View Repository](https://github.com/Mehmetxkck/cloud-security-monitor)
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres" />
+</p>
+
+<a href="https://github.com/Mehmetxkck/cloud-security-monitor">
+  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mehmetxkck&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mehmetxkck&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mehmetxkck&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=Mehmetxkck&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mehmetxkck&theme=tokyo-night&hide_border=true" />
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mehmetxkck&theme=tokyonight" />
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mehmetxkck&theme=tokyonight" />
 </p>
 
 ---
@@ -117,17 +127,20 @@ A backend security monitoring platform designed to analyze authentication logs, 
 ## 🤝 Connect With Me
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/mehmet-kocak-turkey/">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
   <a href="https://github.com/Mehmetxkck">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <i>Build. Learn. Secure. Repeat.</i>
+  <i>"Build. Learn. Secure. Repeat."</i>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:36BCF7&height=120&section=footer" />
 </p>
